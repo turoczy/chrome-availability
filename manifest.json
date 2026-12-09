@@ -16,7 +16,7 @@
     }
   ],
   "oauth2": {
-    "client_id": "REPLACE_ME.apps.googleusercontent.com",
+    "client_id": "498370373932-an1ejv3jbi71eg29ernv3gimqgbi7l0d.apps.googleusercontent.com",
     "scopes": ["https://www.googleapis.com/auth/calendar.freebusy"]
   }
 }
