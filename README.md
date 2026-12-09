@@ -91,4 +91,4 @@ Bugs and ideas: [open an issue](https://github.com/turoczy/chrome-availability/i
 
 ## License
 
-TBD.
+[MIT](LICENSE) © 2026 Rick Turoczy. Use it, copy it, change it, share it. Just keep the copyright notice and credit.
