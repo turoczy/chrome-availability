@@ -26,16 +26,30 @@ Full details: [privacy policy](https://turoczy.github.io/chrome-availability/pri
 
 ## Install
 
-**From the Chrome Web Store:** link TBD.
+### From the Chrome Web Store (easiest)
 
-**From source:**
+Coming soon. The listing is in review. Once it's live, it's one click: **Add to Chrome**.
 
-1. Clone this repo.
-2. Open `chrome://extensions` and turn on Developer mode.
-3. Click Load unpacked and pick the repo folder.
-4. Open a booking page. The first time, Google asks you to approve free/busy access.
+### From this repo (works today)
 
-Heads up: the OAuth client ID in `manifest.json` belongs to the published extension. If it's still in "Testing" mode at Google, only approved test users can sign in. To avoid that, run your own copy (next section).
+No coding needed. Takes about two minutes.
+
+1. **Download it.** On this page, click the green **Code** button, then **Download ZIP**. Unzip it somewhere you'll leave it, like your Documents folder. (Chrome loads the extension from that folder, so don't delete it.)
+2. **Open Chrome's extensions page.** Type `chrome://extensions` in the address bar and press Enter.
+3. **Turn on Developer mode.** It's the switch in the top-right corner.
+4. **Load it.** Click **Load unpacked** and pick the unzipped `chrome-availability` folder (the one with `manifest.json` in it).
+5. **Pin it (optional).** Click the puzzle-piece icon in Chrome's toolbar and pin 🗓 Chrome Availability.
+6. **Try it.** Open any Google Calendar booking page someone sent you. The first time, Google asks to let Chrome Availability see your free/busy times. Click **Allow**. Slots that clash with your calendar turn grey and get struck through. A small chip in the corner says how many.
+
+It uses whatever Google account you're signed into Chrome with.
+
+**Updating:** download the ZIP again, replace the folder, then click the reload arrow on Chrome Availability in `chrome://extensions`. (If you cloned with git instead: `git pull`, then reload.)
+
+**Removing:** click **Remove** on Chrome Availability in `chrome://extensions`. To also revoke its calendar access, go to [myaccount.google.com/permissions](https://myaccount.google.com/permissions) and remove Chrome Availability.
+
+**Something not working?** Make sure you're on a Google Calendar booking page (the address has `calendar.google.com/calendar/…/appointments/`). If the chip says it couldn't read your calendar, reload the page once. Still stuck? [Open an issue](https://github.com/turoczy/chrome-availability/issues).
+
+You don't need your own Google Cloud setup to use it. The next section is only for people who want to run a separate copy under their own Google project.
 
 ## Run your own copy
 

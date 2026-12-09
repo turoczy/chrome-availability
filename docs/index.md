@@ -37,6 +37,6 @@ The full version is on the [privacy policy page]({{ '/privacy/' | relative_url }
 
 ## Install and feedback
 
-Install it from the Chrome Web Store (link coming once it's listed). Bugs, questions, or ideas: [open an issue on GitHub](https://github.com/turoczy/chrome-availability/issues). The code is all there too.
+The Chrome Web Store listing is in review. Until it's live, you can [install it from GitHub](https://github.com/turoczy/chrome-availability#from-this-repo-works-today) in about two minutes. Bugs, questions, or ideas: [open an issue on GitHub](https://github.com/turoczy/chrome-availability/issues). The code is all there too.
 
 Made by Rick Turoczy.
