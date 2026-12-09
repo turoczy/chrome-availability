@@ -15,6 +15,6 @@ Extension ID (stable, from the key in manifest.json): `mafcbnabcopkhabcgadipfcjb
 3. Open a booking page (calendar.google.com/calendar/*appointments/* or a calendar.app.google short link). The first load asks for one-time consent.
 
 ## Tests
-`node --test tests/` runs the lib.js unit tests. tests/fixture.html mimics the slot markup.
+`npm test` (`node --test tests/*.test.mjs`; bare `node --test tests/` errors on Node 22) runs the lib.js unit tests. tests/fixture.html mimics the slot markup.
 
 key.pem is the private key behind the extension ID. It is git-ignored; keep it if you want the same ID later.
