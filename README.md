@@ -10,8 +10,7 @@ Someone sends you a Google Calendar appointment booking page. You scroll through
 
 ## What it does
 
-- Dims the offered slots that overlap with your own Google Calendar.
-- Tags each one "Busy for you."
+- Greys out and strikes through the offered slots that overlap with your own Google Calendar.
 - Shows a small chip in the corner: "Your calendar: 3 of 24 slots busy." You can dismiss it.
 - Leaves every slot clickable. It warns. It doesn't block.
 

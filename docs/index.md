@@ -4,9 +4,9 @@ title: Chrome Availability
 
 # Chrome Availability
 
-You get a link to someone's Google Calendar booking page. You pick a time. Then you realize you already have a meeting then. Chrome Availability fixes that: on those booking pages, it dims the slots that clash with your own Google Calendar and tags them "Busy for you." The slots stay clickable. It just tells you before you click.
+You get a link to someone's Google Calendar booking page. You pick a time. Then you realize you already have a meeting then. Chrome Availability fixes that: on those booking pages, it greys out and strikes through the slots that clash with your own Google Calendar. The slots stay clickable. It just tells you before you click.
 
-*[Screenshot goes here: a booking page with a few dimmed "Busy for you" slots.]*
+*[Screenshot goes here: a booking page with a few greyed-out, struck-through slots.]*
 
 ## How it works
 

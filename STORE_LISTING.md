@@ -14,7 +14,7 @@ Productivity
 ## Detailed description
 Ever pick a time on someone's Google Calendar booking page and only then realize you already have a meeting then?
 
-Chrome Availability checks the offered slots against your own Google Calendar and dims the ones that clash. Each one gets a small "Busy for you" tag. The slots stay clickable. You're just warned first.
+Chrome Availability checks the offered slots against your own Google Calendar and greys out and strikes through the ones that clash. The slots stay clickable. You're just warned first.
 
 How it works
 - Open a Google Calendar appointment-schedule booking page.
@@ -65,6 +65,6 @@ Note: Chrome's user data policy says the disclosure and consent must be shown in
 
 ## Assets required
 - Icon 128x128: exists at icons/icon128.png
-- Screenshots: at least 1, 1280x800 or 640x400 (up to 5). Needed: booking page with some slots dimmed and tagged "Busy for you", plus the chip.
+- Screenshots: at least 1, 1280x800 or 640x400 (up to 5). Needed: booking page with some slots greyed out and struck through, plus the chip.
 - Small promo tile: 440x280. Needed.
 - Marquee promo tile 1400x560: optional.

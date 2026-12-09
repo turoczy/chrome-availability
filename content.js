@@ -68,23 +68,14 @@
       const busy = L.isBusy(s.start, dur, r.busy);
       s.el.dataset.boDone = "1";
       s.el.classList.toggle("bo-busy", busy);
-      const tag = s.el.querySelector(".bo-tag");
-      if (busy) {
-        n++;
-        if (!tag) {
-          const t = document.createElement("span");
-          t.className = "bo-tag";
-          t.textContent = "Busy for you";
-          s.el.appendChild(t);
-        }
-      } else if (tag) tag.remove();
+      if (busy) n++;
     }
     setChip("Your calendar: " + n + " of " + slots.length + " slots busy");
   }
 
   function schedule() { clearTimeout(timer); timer = setTimeout(run, 400); }
 
-  const ours = (n) => n.nodeType === 1 && (n.classList.contains("bo-chip") || n.classList.contains("bo-tag"));
+  const ours = (n) => n.nodeType === 1 && n.classList.contains("bo-chip");
   new MutationObserver((muts) => {
     if (muts.every((m) => [...m.addedNodes, ...m.removedNodes].every(ours))) return;
     schedule();
