@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome Availability",
+  "version": "0.1.0",
+  "description": "Dims Google Calendar appointment-page slots that clash with your own calendar.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6nIRL3S3F+0AmOBZkhScFLD1ge7nvQbNO+Zvso44jH8tJ2q6rcMqExoCECaCEF5hEsuLSgdhppndBjElRwi6ckXEfWjP4BwGqVBUeiXmbIgOgp+oTq7a27oHWH5dllE4SLUN/3P+64uCGAPAO1RVXRQBzOjWrwRQLW/VIqTHWlSmenWo1EjyqGajH80SVk0TWy3d4UXpXpJ5qXBigxSjb43fZjhLXqVw5CWfhdYhrkU4PFUiR1RfqkwNFxksbHQAO1l5ZwpxvJQWza6aoA4OZ1sI9QiyYBsHB2dVDwD0iSD1hgpJaU2dh5K9v/I7MwOkBAlonDOEPm4g+u6tEf4FvQIDAQAB",
+  "permissions": ["identity", "storage"],
+  "host_permissions": ["https://www.googleapis.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://calendar.google.com/calendar/*appointments/*"],
+      "js": ["lib.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "oauth2": {
+    "client_id": "REPLACE_ME.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/calendar.freebusy"]
+  }
+}
