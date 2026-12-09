@@ -1,0 +1,42 @@
+---
+title: Chrome Availability
+---
+
+# Chrome Availability
+
+You get a link to someone's Google Calendar booking page. You pick a time. Then you realize you already have a meeting then. Chrome Availability fixes that: on those booking pages, it dims the slots that clash with your own Google Calendar and tags them "Busy for you." The slots stay clickable. It just tells you before you click.
+
+*[Screenshot goes here: a booking page with a few dimmed "Busy for you" slots.]*
+
+## How it works
+
+1. You open a Google Calendar appointment-schedule booking page.
+2. The extension reads which time slots are shown and how long each appointment is.
+3. It asks Google one question: "When am I busy between the first and last of these slots?"
+4. Any slot that overlaps a busy period gets dimmed and tagged. A small chip in the corner says how many slots are busy. You can dismiss it.
+
+The first time, Google asks you to approve access. After that, it just works.
+
+## Permissions, and why
+
+- **Google Calendar free/busy (read-only).** The extension asks for one Google permission: `calendar.freebusy`. It returns when you're busy and when you're free. No event titles, no guests, no descriptions, no locations. It's what lets the extension compare your calendar to the slots.
+- **identity.** Lets Chrome handle the Google sign-in and hand the extension an access token.
+- **Access to googleapis.com.** The one place it talks to, to make that free/busy request.
+- **Booking pages only.** It runs only on `calendar.google.com/calendar/*appointments/*` pages.
+
+## Privacy, short version
+
+- It reads free/busy times for your primary calendar. Nothing else.
+- Results are held in memory for about five minutes, then gone. Nothing is saved to disk or sent to a server of mine. I don't have a server.
+- No analytics. No ads. No third parties.
+- The only network request goes to Google, over HTTPS.
+
+The full version is on the [privacy policy page]({{ '/privacy/' | relative_url }}).
+
+**Limited Use disclosure.** Chrome Availability's use and transfer to any other app of information received from Google APIs will adhere to [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+## Install and feedback
+
+Install it from the Chrome Web Store (link coming once it's listed). Bugs, questions, or ideas: [open an issue on GitHub](https://github.com/turoczy/chrome-availability/issues). The code is all there too.
+
+Made by Rick Turoczy.
