@@ -37,9 +37,7 @@ Show which time slots on a Google Calendar appointment booking page conflict wit
 
 ## Permission justifications
 - **identity**: Obtains a Google OAuth access token (scope calendar.freebusy only) through chrome.identity so the extension can ask Google when the user is busy.
-- **Host permission https://www.googleapis.com/***: Needed to make the one request to https://www.googleapis.com/calendar/v3/freeBusy. No other host is contacted.
 - **Content script on https://calendar.google.com/calendar/*appointments/***: Reads the visible slots on booking pages and dims the ones that conflict.
-- **storage**: DECLARED IN manifest.json BUT NOT USED by any code. Remove it from the manifest before submitting, and delete this item.
 
 ## Data usage disclosures (Privacy practices tab)
 Answered per what the code does. Re-check against the form's current wording at submission.

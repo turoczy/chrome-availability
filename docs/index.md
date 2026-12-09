@@ -21,7 +21,7 @@ The first time, Google asks you to approve access. After that, it just works.
 
 - **Google Calendar free/busy (read-only).** The extension asks for one Google permission: `calendar.freebusy`. It returns when you're busy and when you're free. No event titles, no guests, no descriptions, no locations. It's what lets the extension compare your calendar to the slots.
 - **identity.** Lets Chrome handle the Google sign-in and hand the extension an access token.
-- **Access to googleapis.com.** The one place it talks to, to make that free/busy request.
+- **No site access beyond the booking pages.** The free/busy request goes to Google's Calendar API, which allows it without any extra permission.
 - **Booking pages only.** It runs only on `calendar.google.com/calendar/*appointments/*` pages.
 
 ## Privacy, short version
