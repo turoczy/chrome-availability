@@ -6,7 +6,7 @@ title: Chrome Availability
 
 You get a link to someone's Google Calendar booking page. You pick a time. Then you realize you already have a meeting then. Chrome Availability fixes that: on those booking pages, it greys out and strikes through the slots that clash with your own Google Calendar. The slots stay clickable. It just tells you before you click.
 
-*[Screenshot goes here: a booking page with a few greyed-out, struck-through slots.]*
+![A Google Calendar booking page with three slots greyed out and struck through, and a chip reading "Your calendar: 3 of 5 slots busy"](images/booking-page.png)
 
 ## How it works
 

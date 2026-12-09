@@ -14,7 +14,7 @@ Someone sends you a Google Calendar appointment booking page. You scroll through
 - Shows a small chip in the corner: "Your calendar: 3 of 24 slots busy." You can dismiss it.
 - Leaves every slot clickable. It warns. It doesn't block.
 
-*[Screenshot goes here.]*
+![A Google Calendar booking page with three slots greyed out and struck through, and a chip reading "Your calendar: 3 of 5 slots busy"](docs/images/booking-page.png)
 
 ## Privacy, in brief
 
