@@ -3,8 +3,16 @@ button[data-date-time].bo-busy {
   outline: 1px solid #9aa0a6;
   outline-offset: -1px;
   text-decoration: line-through;
+  position: relative;
+  overflow: visible;
 }
-.bo-tag { display: block; font-size: 10px; line-height: 1.2; color: #5f6368; text-decoration: none; }
+/* Sits just under the slot, on one line. Absolutely positioned so the
+   button's line-through doesn't carry into it and the slot keeps its size. */
+.bo-tag {
+  position: absolute; left: 0; right: 0; top: 100%; margin-top: 2px;
+  font-size: 10px; line-height: 1.2; color: #5f6368;
+  white-space: nowrap; text-align: center; pointer-events: none;
+}
 .bo-chip {
   position: fixed; right: 16px; bottom: 16px; z-index: 2147483647;
   display: flex; align-items: center; gap: 8px; padding: 6px 10px;
