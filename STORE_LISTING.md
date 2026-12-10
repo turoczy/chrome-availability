@@ -2,35 +2,43 @@
 
 Not published by GitHub Pages (only /docs is).
 
-## Name
-Chrome Availability
+## Name (manifest "name"; keep under 45 chars)
+Chrome Availability: Free/Busy Checker
 
-## Short description (max 132 chars)
-Dims Google Calendar booking-page time slots that clash with your own calendar, so you see conflicts before you click.
+## Short description (manifest "description"; max 132 chars)
+See your Google Calendar free/busy on Google Calendar booking pages. Slots that clash with your calendar are greyed out.
 
 ## Category suggestion
 Productivity
 
 ## Detailed description
-Ever pick a time on someone's Google Calendar booking page and only then realize you already have a meeting then?
+Keyword-rich version (0.1.2, 2026-12-10). Web Store spam rule: no keyword more than 5 times.
 
-Chrome Availability checks the offered slots against your own Google Calendar and greys out and strikes through the ones that clash. The slots stay clickable. You're just warned first.
+Booking a meeting on someone's Google Calendar booking page? Google shows you their open slots, but not your own availability. So you pick a time and only then find the conflict with a meeting you already have.
+
+Chrome Availability adds your own free/busy to Google Calendar appointment schedule booking pages, the way Calendly shows your calendar next to the open times. Every slot that clashes with your Google Calendar is greyed out and struck through, so you can see at a glance which times actually work for you and avoid double-booking.
 
 How it works
-- Open a Google Calendar appointment-schedule booking page.
-- The extension asks Google when you're busy across the visible slots.
-- Clashing slots are dimmed and tagged. A small chip shows how many are busy (you can dismiss it).
+- Open a Google Calendar appointment booking page someone sent you.
+- Chrome Availability checks the visible time slots against your own Google Calendar.
+- Slots that conflict with your calendar are dimmed. A small chip shows how many are busy, for example "Your calendar: 3 of 24 slots busy." You can dismiss it.
+- Every slot stays clickable. It warns you about scheduling conflicts. It never blocks you.
 
-Privacy
-- Uses only the read-only Google Calendar free/busy permission. It sees when you're busy, not event titles or details.
-- Results are kept in memory for about five minutes. Nothing is saved or sent to any server of mine.
-- No analytics, no ads, no third parties.
+Privacy first
+- Uses only Google's read-only free/busy permission (calendar.freebusy). It sees when you're busy, not your event titles, guests, or details.
+- Nothing is stored. Results stay in memory for about five minutes.
+- No analytics, no ads, no third parties. The only request goes to Google.
+- Runs only on appointment booking pages.
 
-Privacy policy: https://turoczy.github.io/chrome-availability/privacy/
+Free and open source. Source code, install steps, and feedback: https://github.com/turoczy/chrome-availability
 Homepage: https://turoczy.github.io/chrome-availability/
-Source and feedback: https://github.com/turoczy/chrome-availability
+Privacy policy: https://turoczy.github.io/chrome-availability/privacy/
 
-Chrome Availability's use and transfer to any other app of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements.
+Chrome Availability is not affiliated with or endorsed by Google. Its use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
+
+## GitHub repo "About" (set on github.com, gear icon)
+- Description: Chrome extension: see your own Google Calendar free/busy on Google Calendar appointment booking pages.
+- Topics: chrome-extension, google-calendar, free-busy, appointment-scheduling, calendar, scheduling
 
 ## Single purpose statement
 Show which time slots on a Google Calendar appointment booking page conflict with the user's own Google Calendar availability.
