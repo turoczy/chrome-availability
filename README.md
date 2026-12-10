@@ -2,7 +2,7 @@
 
 A Chrome extension that dims the slots on Google Calendar booking pages that clash with your own calendar.
 
-[Homepage](https://turoczy.github.io/chrome-availability/) · [Privacy policy](https://turoczy.github.io/chrome-availability/privacy/)
+[Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/chrome-availability/ngjdgamhbjanmoecdpmgmenmcapiiddp) · [Homepage](https://turoczy.github.io/chrome-availability/) · [Privacy policy](https://turoczy.github.io/chrome-availability/privacy/)
 
 ## Why
 
@@ -28,11 +28,14 @@ Full details: [privacy policy](https://turoczy.github.io/chrome-availability/pri
 
 ### From the Chrome Web Store (easiest)
 
-Coming soon. The listing is in review. Once it's live, it's one click: **Add to Chrome**.
+1. Open [Chrome Availability on the Chrome Web Store](https://chromewebstore.google.com/detail/chrome-availability/ngjdgamhbjanmoecdpmgmenmcapiiddp) and click **Add to Chrome**.
+2. Open any Google Calendar booking page someone sent you. The first time, Google asks to let Chrome Availability see your free/busy times. Click **Allow**.
 
-### From this repo (works today)
+It updates itself. To remove it, right-click its icon and choose **Remove from Chrome**.
 
-No coding needed. Takes about two minutes.
+### From this repo
+
+For anyone who'd rather run the code straight from GitHub. No coding needed. Takes about two minutes.
 
 1. **Download it.** On this page, click the green **Code** button, then **Download ZIP**. Unzip it somewhere you'll leave it, like your Documents folder. (Chrome loads the extension from that folder, so don't delete it.)
 2. **Open Chrome's extensions page.** Type `chrome://extensions` in the address bar and press Enter.

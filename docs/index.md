@@ -6,6 +6,8 @@ title: Chrome Availability
 
 You get a link to someone's Google Calendar booking page. You pick a time. Then you realize you already have a meeting then. Chrome Availability fixes that: on those booking pages, it greys out and strikes through the slots that clash with your own Google Calendar. The slots stay clickable. It just tells you before you click.
 
+**[Add it to Chrome from the Chrome Web Store](https://chromewebstore.google.com/detail/chrome-availability/ngjdgamhbjanmoecdpmgmenmcapiiddp).**
+
 ![A Google Calendar booking page with three slots greyed out and struck through, and a chip reading "Your calendar: 3 of 5 slots busy"](images/booking-page.png)
 
 ## How it works
@@ -37,6 +39,6 @@ The full version is on the [privacy policy page]({{ '/privacy/' | relative_url }
 
 ## Install and feedback
 
-The Chrome Web Store listing is in review. Until it's live, you can [install it from GitHub](https://github.com/turoczy/chrome-availability#from-this-repo-works-today) in about two minutes. Bugs, questions, or ideas: [open an issue on GitHub](https://github.com/turoczy/chrome-availability/issues). The code is all there too.
+**[Get Chrome Availability on the Chrome Web Store](https://chromewebstore.google.com/detail/chrome-availability/ngjdgamhbjanmoecdpmgmenmcapiiddp).** Click **Add to Chrome**, open a booking page, and approve the calendar access once. Prefer to run it from the source? [Install it from GitHub](https://github.com/turoczy/chrome-availability#from-this-repo) in about two minutes. Bugs, questions, or ideas: [open an issue on GitHub](https://github.com/turoczy/chrome-availability/issues). The code is all there too.
 
 Made by Rick Turoczy.
