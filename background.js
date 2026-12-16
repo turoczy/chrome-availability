@@ -1,3 +1,5 @@
+importScripts("lib.js", "settings.js");
+
 const CACHE_MS = 5 * 60 * 1000;
 const cache = new Map(); // key -> {at, busy}
 
@@ -50,6 +52,13 @@ async function freebusy(timeMin, timeMax) {
 }
 
 chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
+  if (msg && msg.type === "settings") {
+    self.BookingSettings.load().then(
+      (settings) => sendResponse({ ok: true, settings }),
+      (err) => sendResponse({ ok: false, error: String((err && err.message) || err).slice(0, 120) })
+    );
+    return true; // async response
+  }
   if (!msg || msg.type !== "freebusy") return;
   freebusy(msg.timeMin, msg.timeMax).then(
     (busy) => sendResponse({ ok: true, busy }),

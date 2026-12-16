@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Chrome Availability settings</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 280px; margin: 0; padding: 16px; font: 14px/1.4 system-ui, sans-serif; }
+  h1 { font-size: 15px; margin: 0 0 12px; }
+  label { display: block; font-weight: 600; margin-top: 14px; }
+  select { display: block; width: 100%; margin: 6px 0 4px; padding: 6px; font: inherit; }
+  p { margin: 0; font-size: 12px; opacity: .75; }
+  #status { margin-top: 14px; min-height: 17px; }
+</style>
+<h1>Chrome Availability</h1>
+<label for="gapMin">Gap between meetings</label>
+<select id="gapMin" aria-describedby="gapHelp" disabled></select>
+<p id="gapHelp">Greys out slots too close to a meeting, before or after.</p>
+<label for="maxPerDay">Max meetings per day</label>
+<select id="maxPerDay" aria-describedby="maxHelp" disabled></select>
+<p id="maxHelp">Greys out the rest of a day that’s full. The count is approximate. It counts blocks of busy time, so back-to-back meetings may count as one, and anything else marked busy counts, too.</p>
+<p id="status" role="status"></p>
+<script src="lib.js"></script>
+<script src="settings.js"></script>
+<script src="popup.js"></script>
+</html>

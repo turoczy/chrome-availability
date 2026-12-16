@@ -1,6 +1,6 @@
 (function () {
   const L = self.BookingOverlayLib;
-  let chip = null, dismissed = false, timer = null, lastKey = "";
+  let chip = null, dismissed = false, timer = null, lastKey = "", runId = 0;
 
   function pageDuration() {
     const text = document.body.innerText || "";
@@ -46,10 +46,13 @@
       .filter((s) => Number.isFinite(s.start));
     if (!slots.length) return;
     const dur = pageDuration();
-    const range = L.visibleRange(slots.map((s) => s.start), dur);
-    const key = range.min + "|" + range.max + "|" + dur + "|" + slots.length;
+    const saved = await send({ type: "settings" });
+    const settings = L.normalizeSettings(saved && saved.settings); // unreadable = off
+    const range = L.queryRange(slots.map((s) => s.start), dur, settings);
+    const key = [range.min, range.max, dur, slots.length, settings.gapMin, settings.maxPerDay].join("|");
     if (key === lastKey && slots.every((s) => s.el.dataset.boDone)) return;
     lastKey = key;
+    const id = ++runId;
 
     setChip("Checking your calendar…");
     const r = await send({
@@ -57,23 +60,30 @@
       timeMin: new Date(range.min).toISOString(),
       timeMax: new Date(range.max).toISOString(),
     });
+    if (id !== runId) return; // a newer run has taken over
     if (!r || !r.ok) {
       lastKey = ""; // allow retry on next change
       setChip("Couldn’t read your calendar: " + ((r && r.error) || "unknown"));
       return;
     }
 
-    let n = 0;
+    let n = 0, limited = 0;
     for (const s of slots) {
-      const busy = L.isBusy(s.start, dur, r.busy);
+      const status = L.slotStatus(s.start, dur, r.busy, settings);
       s.el.dataset.boDone = "1";
-      s.el.classList.toggle("bo-busy", busy);
-      if (busy) n++;
+      s.el.classList.toggle("bo-busy", status !== "free");
+      if (status === "busy") n++;
+      if (status === "limited") limited++;
     }
-    setChip("Your calendar: " + n + " of " + slots.length + " slots busy");
+    setChip("Your calendar: " + n + " of " + slots.length + " slots busy" +
+      (limited ? ", " + limited + " more past your limits" : ""));
   }
 
   function schedule() { clearTimeout(timer); timer = setTimeout(run, 400); }
+
+  chrome.runtime.onMessage.addListener((msg) => {
+    if (msg && msg.type === "settings-changed") schedule();
+  });
 
   const ours = (n) => n.nodeType === 1 && n.classList.contains("bo-chip");
   new MutationObserver((muts) => {

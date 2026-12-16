@@ -5,23 +5,25 @@ permalink: /privacy/
 
 # Chrome Availability Privacy Policy
 
-Effective date: 2026-12-09
+Effective date: 2026-12-16
 
 Chrome Availability is a Chrome extension by Rick Turoczy. It dims time slots on Google Calendar appointment booking pages when they clash with your own calendar. This page explains what it touches and what it does with it. [Back to the homepage]({{ '/' | relative_url }}).
 
 ## Data the extension accesses
 
-Only your Google Calendar free/busy information for your primary calendar, over the time range of the slots shown on the booking page. This comes through a single read-only Google permission, `https://www.googleapis.com/auth/calendar.freebusy`. It tells the extension when you are busy and when you are free. It does not include event titles, descriptions, guests, locations, or any other event details.
+Only your Google Calendar free/busy information for your primary calendar, over the time range of the slots shown on the booking page. If you set a gap between meetings, the range is wider by that gap. If you set a daily maximum, it covers the whole of each day in the range. This comes through a single read-only Google permission, `https://www.googleapis.com/auth/calendar.freebusy`. It tells the extension when you are busy and when you are free. It does not include event titles, descriptions, guests, locations, or any other event details.
 
 The extension also reads the booking page itself (the visible time slots and the appointment length) so it knows which slots to check. It runs only on `https://calendar.google.com/calendar/*appointments/*` pages.
 
 ## How the data is used
 
-To compare your busy times to the slots on the page, so it can dim and tag slots that overlap. That is the only use. It is not used for advertising, profiling, or anything else.
+To compare your busy times to the slots on the page, so it can dim and tag slots that overlap or go past the limits you set. That is the only use. It is not used for advertising, profiling, or anything else.
 
 ## Storage and retention
 
 Busy intervals are kept in memory in the extension's background process for about five minutes, so reloading the page doesn't re-ask Google. After that they are discarded, and they are lost whenever the browser closes the process. The extension does not write your calendar data to disk, browser storage, or any server.
+
+The extension saves two settings in Chrome on your computer: your gap between meetings and your maximum meetings per day. They contain no calendar data and are not sent anywhere. Removing the extension deletes them.
 
 Google sign-in is handled by Chrome's identity system. The access token is managed by Chrome, not stored by the extension.
 

@@ -12,14 +12,24 @@ Someone sends you a Google Calendar appointment booking page. You scroll through
 
 - Greys out and strikes through the offered slots that overlap with your own Google Calendar.
 - Shows a small chip in the corner: "Your calendar: 3 of 24 slots busy." You can dismiss it.
+- Lets you set a gap between meetings and a max number of meetings per day. Slots past those limits are greyed out, too.
 - Leaves every slot clickable. It warns. It doesn't block.
 
 ![A Google Calendar booking page with three slots greyed out and struck through, and a chip reading "Your calendar: 3 of 5 slots busy"](docs/images/booking-page.png)
 
+## Settings
+
+Click the Chrome Availability icon in Chrome's toolbar. Both settings start off.
+
+- **Gap between meetings:** None, or 5 to 60 minutes. Say you have a meeting from 11:00 to 11:30 and want a 15-minute gap. The 11:30 slot is greyed out. So is any slot that would end less than 15 minutes before 11:00.
+- **Max meetings per day:** Unlimited, or 1 to 10. Once a day reaches your max, the rest of its slots are greyed out.
+
+The daily count is approximate. Google's free/busy data says when you're busy, not how many events you have. So each block of busy time counts as one meeting. Back-to-back meetings may count as one, and anything else marked busy counts, too.
+
 ## Privacy, in brief
 
 - Reads free/busy times only, through the read-only `calendar.freebusy` scope. No event titles or details.
-- Nothing is stored. Results sit in memory for about five minutes.
+- Your calendar data is never stored. Results sit in memory for about five minutes. Only your two settings are saved, in Chrome on your computer.
 - No analytics, no ads, no third parties. The only network call is to Google.
 
 Full details: [privacy policy](https://turoczy.github.io/chrome-availability/privacy/).
@@ -68,9 +78,10 @@ You don't need your own Google Cloud setup to use it. The next section is only f
 
 - The content script runs only on `https://calendar.google.com/calendar/*appointments/*` pages.
 - Each slot on the page is a `button` with a `data-date-time` attribute (epoch milliseconds). The script collects them.
-- It reads the appointment length from the page text, finds the first and last slot, and asks the background service worker for free/busy over that range.
+- It reads the appointment length from the page text, finds the first and last slot, and asks the background service worker for free/busy over that range. A gap setting widens the range by the gap. A daily max widens it to whole days.
 - The service worker gets a token through `chrome.identity` and sends one `POST` to `https://www.googleapis.com/calendar/v3/freeBusy` for your primary calendar. It caches the answer in memory for five minutes.
-- Any slot whose time window overlaps a busy interval gets dimmed and tagged.
+- Any slot whose time window overlaps a busy interval, or goes past your limits, gets dimmed and tagged.
+- The settings live in the extension's own IndexedDB, which needs no extra permission.
 - A `MutationObserver` watches the page, so slots that load later (next week, a different day) get checked too.
 
 ## Tests
@@ -79,7 +90,7 @@ You don't need your own Google Cloud setup to use it. The next section is only f
 npm test
 ```
 
-That runs the unit tests for `lib.js` (duration parsing, overlap math). Use `npm test`, not a bare `node --test tests/`, which errors on Node 22. `tests/fixture.html` mimics the slot markup.
+That runs the unit tests for `lib.js` (duration parsing, overlap math, gap, and daily max). Use `npm test`, not a bare `node --test tests/`, which errors on Node 22. `tests/fixture.html` mimics the slot markup.
 
 ## Limitations
 

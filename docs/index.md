@@ -17,6 +17,8 @@ You get a link to someone's Google Calendar booking page. You pick a time. Then 
 3. It asks Google one question: "When am I busy between the first and last of these slots?"
 4. Any slot that overlaps a busy period gets dimmed and tagged. A small chip in the corner says how many slots are busy. You can dismiss it.
 
+Want some breathing room? Click the extension's icon to set a gap between meetings or a max number of meetings per day. Slots past your limits get dimmed, too. (With either one on, the question to Google covers a little more time: the gap on each side, or the whole day.) The daily count is approximate, because Google only says when you're busy, not how many meetings you have.
+
 The first time, Google asks you to approve access. After that, it just works.
 
 ## Permissions, and why
@@ -29,7 +31,8 @@ The first time, Google asks you to approve access. After that, it just works.
 ## Privacy, short version
 
 - It reads free/busy times for your primary calendar. Nothing else.
-- Results are held in memory for about five minutes, then gone. Nothing is saved to disk or sent to a server of mine. I don't have a server.
+- Results are held in memory for about five minutes, then gone. Your calendar data is never saved to disk or sent to a server of mine. I don't have a server.
+- Your two settings are saved in Chrome on your computer. That's all that's saved.
 - No analytics. No ads. No third parties.
 - The only network request goes to Google, over HTTPS.
 

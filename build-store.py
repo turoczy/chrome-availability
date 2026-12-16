@@ -13,7 +13,7 @@ import os
 import zipfile
 
 STORE_CLIENT_ID = "498370373932-1hsss8gnbgvhs2gn2jb30ccn7ojd0hja.apps.googleusercontent.com"
-FILES = ["background.js", "content.js", "content.css", "lib.js"]
+FILES = ["background.js", "content.js", "content.css", "lib.js", "settings.js", "popup.html", "popup.js"]
 
 here = os.path.dirname(os.path.abspath(__file__))
 os.chdir(here)

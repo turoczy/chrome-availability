@@ -12,7 +12,7 @@ See your Google Calendar free/busy on Google Calendar booking pages. Slots that 
 Productivity
 
 ## Detailed description
-Keyword-rich version (0.1.2, 2026-12-10). Web Store spam rule: no keyword more than 5 times.
+Keyword-rich version (0.1.2, 2026-12-10; settings added for 0.2.0, 2026-12-16). Web Store spam rule: no keyword more than 5 times.
 
 Booking a meeting on someone's Google Calendar booking page? Google shows you their open slots, but not your own availability. So you pick a time and only then find the conflict with a meeting you already have.
 
@@ -24,9 +24,13 @@ How it works
 - Slots that conflict with your calendar are dimmed. A small chip shows how many are busy, for example "Your calendar: 3 of 24 slots busy." You can dismiss it.
 - Every slot stays clickable. It warns you about scheduling conflicts. It never blocks you.
 
+Set your own limits (optional)
+- Gap between meetings: grey out slots that don't leave you time to recover, from 5 to 60 minutes.
+- Max meetings per day: once a day is full, the rest of it is greyed out. The count is approximate, because it counts blocks of busy time.
+
 Privacy first
 - Uses only Google's read-only free/busy permission (calendar.freebusy). It sees when you're busy, not your event titles, guests, or details.
-- Nothing is stored. Results stay in memory for about five minutes.
+- Your events and busy times are never stored. Results stay in memory for about five minutes. Only your two settings are saved, on your computer.
 - No analytics, no ads, no third parties. The only request goes to Google.
 - Runs only on appointment booking pages.
 
