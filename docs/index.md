@@ -10,6 +10,8 @@ You get a link to someone's Google Calendar booking page. You pick a time. Then 
 
 ![A Google Calendar booking page with three slots greyed out and struck through, and a chip reading "Your calendar: 3 of 5 slots busy"](images/booking-page.png)
 
+**New in 0.2.0:** set a gap between meetings and a max number of meetings per day. [See the changelog]({{ '/changelog/' | relative_url }}).
+
 ## How it works
 
 1. You open a Google Calendar appointment-schedule booking page.

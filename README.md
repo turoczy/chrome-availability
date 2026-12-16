@@ -2,7 +2,7 @@
 
 A Chrome extension that dims the slots on Google Calendar booking pages that clash with your own calendar.
 
-[Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/chrome-availability/ngjdgamhbjanmoecdpmgmenmcapiiddp) · [Homepage](https://turoczy.github.io/chrome-availability/) · [Privacy policy](https://turoczy.github.io/chrome-availability/privacy/)
+[Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/chrome-availability/ngjdgamhbjanmoecdpmgmenmcapiiddp) · [Homepage](https://turoczy.github.io/chrome-availability/) · [Changelog](https://turoczy.github.io/chrome-availability/changelog/) · [Privacy policy](https://turoczy.github.io/chrome-availability/privacy/)
 
 ## Why
 
