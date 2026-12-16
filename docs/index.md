@@ -46,4 +46,4 @@ The full version is on the [privacy policy page]({{ '/privacy/' | relative_url }
 
 **[Get Chrome Availability on the Chrome Web Store](https://chromewebstore.google.com/detail/chrome-availability/ngjdgamhbjanmoecdpmgmenmcapiiddp).** Click **Add to Chrome**, open a booking page, and approve the calendar access once. Prefer to run it from the source? [Install it from GitHub](https://github.com/turoczy/chrome-availability#from-this-repo) in about two minutes. Bugs, questions, or ideas: [open an issue on GitHub](https://github.com/turoczy/chrome-availability/issues). The code is all there too.
 
-Made by Rick Turoczy.
+Made by [Rick Turoczy](https://turoczy.co/).
